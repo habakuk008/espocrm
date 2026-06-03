@@ -99,8 +99,8 @@
     "timepicker": "^1.11.15",
     "turndown": "^7.2.0",
     "underscore": "^1.13.8",
-    "vis-data": "^7.1.6",
-    "vis-timeline": "^7.7.2"
+    "vis-data": "^8.0.4",
+    "vis-timeline": "^8.5.1"
   },
   "engines": {
     "npm": ">=8",
